@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Complete Responsive Personal Portfolio Website Using HTML CSS & JavaScript | Codehal</title>
+  <!-- boxicons -->
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <!-- custom css -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- header -->
+  <header class="active">
+    <a href="#" class="logo">
+      <img src="assets/images/logo.png" alt="Meet Logo" style="height: 35px;">
+    </a>
+
+    <i class='bx bx-menu' id="menu-icon"></i>
+
+    <nav>
+      <a href="#" class="active">Home</a>
+      <a href="#">Services</a>
+      <a href="#">Resume</a>
+      <a href="#">Portfolio</a>
+      <a href="#">Contact</a>
+
+    </nav>
+  </header>
+
+
+  <!-- bars background -->
+  <div class="bars-box active">
+    <div class="bar" style="--i:6;"></div>
+    <div class="bar" style="--i:5;"></div>
+    <div class="bar" style="--i:4;"></div>
+    <div class="bar" style="--i:3;"></div>
+    <div class="bar" style="--i:2;"></div>
+    <div class="bar" style="--i:1;"></div>
+
+  </div>
+
+
+  <!-- home section -->
+  <section class="home active">
+    <div class="home-details">
+      <h1>Meet Rakholiya</h1>
+      <h2>I am a
+        <span style="--i:4;" data-text="Full Stack Website Developer">Full Stack Website Developer</span>
+        <!-- <span style="--i:3;" data-text="Youtuber">Youtuber</span>
+                <span style="--i:2;" data-text="Blogger">Blogger</span>
+                <span style="--i:1;" data-text="Designer">Designer</span> -->
+      </h2>
+      <p>I’m a Full Stack MERN Developer who loves building powerful, user-friendly web applications from start to
+        finish. I work with technologies like MongoDB, Express, React, and Node.js to create dynamic, scalable, and
+        responsive websites. From designing clean front-end interfaces to developing secure back-end systems and APIs, I
+        focus on performance, functionality, and user experience. My goal is to deliver modern web solutions that look
+        great, work smoothly, and help businesses grow online.</p>
+      <div class="btn-sci">
+        <a href="assets/resume.pdf" target="_blank" class="btn">Download CV</a>
+        <div class="sci">
+          <a href="https://www.instagram.com/meet_rakholiya20/?igsh=MTVjZXBicjV0ams2MQ%3D%3D#" target="_blank"><i
+              class='bx bxl-instagram'></i></a>
+          <a href="#" target="_blank"><i class='bx bxl-facebook'></i></a>
+          <a href="https://t.me/meet_rakholiya20" target="_blank"><i class='bx bxl-telegram'></i></a>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="home-img">
+      <div class="img-box">
+        <div class="img-item">
+          <img src="assets/images/home1.jpeg" alt="">
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- services section -->
+  <section class="services">
+    <h2 class="heading">My <span>Services</span></h2>
+    <div class="services-container">
+
+      <!-- Frontend Development -->
+      <div class="services-box">
+        <div class="icon">
+          <i class='bx bx-code-alt'></i>
+        </div>
+        <h3>Frontend Development</h3>
+        <p>I build responsive and interactive user interfaces using React.js, HTML5, CSS3, and modern JavaScript (ES6+).
+          Every application is designed for smooth navigation, optimal performance, and an intuitive user experience
+          that keeps visitors engaged.</p>
+      </div>
+
+      <!-- Backend Development -->
+      <div class="services-box">
+        <div class="icon">
+          <i class='bx bx-server'></i>
+        </div>
+        <h3>Backend Development</h3>
+        <p>I develop scalable backend systems using Node.js and Express.js, implementing server-side logic, routing, and
+          APIs. My focus is on performance, security, and ensuring seamless data flow between frontend and backend
+          components.</p>
+      </div>
+
+      <!-- Database Management -->
+      <div class="services-box">
+        <div class="icon">
+          <i class='bx bxl-mongodb'></i>
+        </div>
+        <h3>Database Management</h3>
+        <p>I design and manage databases using MongoDB and Mongoose, creating efficient schemas and queries. This
+          ensures secure, reliable storage and retrieval of data while optimizing application performance and
+          scalability.</p>
+      </div>
+
+      <!-- RESTful API Development -->
+      <div class="services-box">
+        <div class="icon">
+          <i class='bx bx-network-chart'></i>
+        </div>
+        <h3>RESTful API Development</h3>
+        <p>I create RESTful APIs to connect frontend and backend systems seamlessly. APIs are designed to be secure,
+          efficient, and maintainable, enabling applications to communicate and exchange data smoothly across multiple
+          platforms.</p>
+      </div>
+
+      <!-- Authentication & Security -->
+      <div class="services-box">
+        <div class="icon">
+          <i class='bx bx-lock-alt'></i>
+        </div>
+        <h3>Authentication & Security</h3>
+        <p>I implement secure authentication mechanisms using JWT, OAuth, and encryption. This ensures that user data is
+          protected, access is controlled, and applications are resilient against common security threats.</p>
+      </div>
+
+      <!-- State Management -->
+      <div class="services-box">
+        <div class="icon">
+          <i class='bx bx-cog'></i>
+        </div>
+        <h3>State Management</h3>
+        <p>I manage complex application states using Redux, Context API, and React Hooks. This provides predictable,
+          maintainable, and optimized state handling, which enhances user experience and application stability.</p>
+      </div>
+
+      <!-- Real-time Applications -->
+      <div class="services-box">
+        <div class="icon">
+          <i class='bx bx-chat'></i>
+        </div>
+        <h3>Real-time Applications</h3>
+        <p>I build real-time features like chat applications, notifications, and live dashboards using Socket.io. These
+          functionalities provide users with dynamic, instant updates, making web applications highly interactive and
+          engaging.</p>
+      </div>
+
+      <!-- Responsive UI & Design -->
+      <div class="services-box">
+        <div class="icon">
+          <i class='bx bx-devices'></i>
+        </div>
+        <h3>Responsive UI & Design</h3>
+        <p>I design visually appealing and responsive interfaces using Tailwind CSS, Bootstrap, or custom CSS. Every
+          layout is crafted to adapt seamlessly across all devices, ensuring consistent user experience on mobile,
+          tablet, and desktop.</p>
+      </div>
+
+      <!-- Testing & Debugging -->
+      <div class="services-box">
+        <div class="icon">
+          <i class='bx bx-test-tube'></i>
+        </div>
+        <h3>Testing & Debugging</h3>
+        <p>I perform thorough testing and debugging to deliver reliable applications. Using tools like Postman and
+          Chrome DevTools, I identify and fix issues while ensuring optimal performance, cross-browser compatibility,
+          and bug-free functionality.</p>
+      </div>
+
+      <!-- Deployment & Hosting -->
+      <div class="services-box">
+        <div class="icon">
+          <i class='bx bx-cloud-upload'></i>
+        </div>
+        <h3>Deployment & Hosting</h3>
+        <p>I deploy applications on platforms such as Vercel, Render, Netlify, and Heroku. This includes configuring
+          servers, environments, and continuous deployment pipelines to ensure live applications run smoothly and
+          reliably.</p>
+      </div>
+
+      <!-- Payment Gateway Integration -->
+      <div class="services-box">
+        <div class="icon">
+          <i class='bx bx-credit-card'></i>
+        </div>
+        <h3>Payment Gateway Integration</h3>
+        <p>I integrate secure payment solutions like Stripe and Razorpay, enabling smooth online transactions. This
+          ensures users have a safe, reliable, and seamless checkout experience across e-commerce and subscription
+          platforms.</p>
+      </div>
+
+      <!-- Version Control & Collaboration -->
+      <div class="services-box">
+        <div class="icon">
+          <i class='bx bx-git-branch'></i>
+        </div>
+        <h3>Version Control & Collaboration</h3>
+        <p>I use Git and GitHub for version control and collaborative development. This ensures clean code management,
+          efficient teamwork, and smooth project workflows, making application development more organized and scalable.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- resume section -->
+  <section class="resume">
+    <div class="resume-container">
+      <div class="resume-box">
+        <h2>Why Hire Me?</h2>
+        <p class="desc">Hire me because I’m reliable, hardworking, and eager to learn. I can add value to your
+          team with the skills and experience I’ve gained.
+        </p>
+        <button class="resume-btn active">Experience</button>
+        <button class="resume-btn">Education</button>
+        <button class="resume-btn">Skills</button>
+        <button class="resume-btn">About Me</button>
+      </div>
+
+      <div class="resume-box">
+        <div class="resume-detail experience">
+          <h2 class="heading">My<span>Experience</span></h2>
+          <p class="desc">I have more than 4.5 years of hands-on experience in building full-stack web applications
+            using the MERN stack — from dynamic front-end interfaces to robust back-end systems. Over the years, I’ve
+            worked on projects focused on performance, scalability, and delivering real business value.<br>
+            👉 Explore my experience below to see the showcase of my work and experience.
+          </p>
+          <div class="resume-list">
+
+            <div class="resume-item this-only">
+              <p class="year">July, 2024 - Present</p>
+              <h3>Freelance Full Stack Website Developer</h3>
+              <p class="company">Self-Employed</p>
+              <p>As a freelance Full Stack Developer, I’ve helped clients
+                build modern, dynamic, and fully functional web
+                applications tailored to their business needs. I focus on
+                developing responsive interfaces, robust backend
+                systems, and seamless user experiences using the MERN
+                stack. Freelancing has allowed me to collaborate with
+                diverse clients, manage projects independently, and
+                continuously sharpen my technical and problem-solving
+                skills.
+              </p>
+            </div>
+
+            <div class="resume-item this-only">
+              <p class="year">Jan, 2022 - June, 2024</p>
+              <h3>Full Stack Website Developer</h3>
+              <p class="company">Adbrains Technology</p>
+              <p>During my time at Adbrains Technology, I worked as a
+                Full Stack Developer, building dynamic and scalable web
+                applications using the MERN stack. I focused on creating
+                responsive, high-performing solutions that delivered
+                great user experiences and met client objectives. This
+                role allowed me to work on end-to-end development —
+                from frontend design to backend logic and database
+                integration — enhancing my technical expertise,
+                problem-solving abilities, and overall professional
+                growth.
+              </p>
+            </div>
+
+
+
+          </div>
+
+        </div>
+
+        <div class="resume-detail education">
+          <h2 class="heading">My<span>Education</span></h2>
+          <p class="desc">Complete Responsive Personal Portfolio Website Using HTML CSS & JavaScript | Codehal
+            Portfolio Website Using HTML CSS & JavaScript | Codehal
+          </p>
+          <div class="resume-list">
+
+            <div class="resume-item">
+              <p class="year">2022</p>
+              <h3>Gujarat University</h3>
+              <p class="company">BSc IT</p>
+              <p>Completed my BSc in Information Technology from Gujarat University, where I built a strong foundation
+                in programming, web development, and database management. This course helped me understand core IT
+                concepts and practical applications. It also strengthened my problem-solving skills and sparked my
+                passion for creating digital solutions.</p>
+
+            </div>
+
+            <div class="resume-item">
+              <p class="year">2017 - 2019</p>
+              <h3>P.P Savani Vidhyalay</h3>
+              <p class="company">Commerce</p>
+              <p>Completed my higher secondary education in Commerce at P.P Savani Vidhyalay. This period helped me
+                develop analytical thinking, discipline, and a strong academic base. It also gave me a broader
+                perspective that supports my professional and technical journey today.</p>
+
+            </div>
+
+
+          </div>
+        </div>
+
+        <div class="resume-detail Skills">
+          <h2 class="heading">My<span>Skills</span></h2>
+          <p class="desc">
+            A blend of technical expertise and creativity — I specialize in building responsive and dynamic websites on
+            Shopify and WordPress, with strong skills in theme development, plugin customization, and performance
+            optimization.
+          </p>
+
+          <div class="resume-list">
+            <div class="resume-item">
+              <i class='bx bx-code-alt'></i>
+              <span>HTML5, CSS3, JavaScript (ES6+)</span>
+            </div>
+
+            <div class="resume-item">
+              <i class='bx bxl-react'></i>
+              <span>React.js</span>
+            </div>
+
+            <div class="resume-item">
+              <i class='bx bxl-nodejs'></i>
+              <span>Node.js</span>
+            </div>
+
+            <div class="resume-item">
+              <i class='bx bx-layer'></i>
+              <span>Express.js</span>
+            </div>
+
+            <div class="resume-item">
+              <i class='bx bxl-mongodb'></i>
+              <span>MongoDB</span>
+            </div>
+
+            <div class="resume-item">
+              <i class='bx bx-data'></i>
+              <span>Mongoose</span>
+            </div>
+
+            <div class="resume-item">
+              <i class='bx bx-lock-alt'></i>
+              <span>JWT Authentication & Security</span>
+            </div>
+
+            <div class="resume-item">
+              <i class='bx bx-devices'></i>
+              <span>Responsive Design (Tailwind CSS, Bootstrap)</span>
+            </div>
+
+            <div class="resume-item">
+              <i class='bx bx-git-branch'></i>
+              <span>Git & GitHub</span>
+            </div>
+
+            <div class="resume-item">
+              <i class='bx bx-network-chart'></i>
+              <span>RESTful API Development</span>
+            </div>
+
+            <div class="resume-item">
+              <i class='bx bx-test-tube'></i>
+              <span>Postman & API Testing</span>
+            </div>
+
+            <div class="resume-item">
+              <i class='bx bx-cloud-upload'></i>
+              <span>Deployment (Vercel, Render, Netlify)</span>
+            </div>
+
+            <div class="resume-item">
+              <i class='bx bx-chat'></i>
+              <span>Real-time Communication (Socket.io)</span>
+            </div>
+
+            <div class="resume-item">
+              <i class='bx bx-credit-card'></i>
+              <span>Payment Integration (Stripe, Razorpay)</span>
+            </div>
+
+            <div class="resume-item">
+              <i class='bx bx-cog'></i>
+              <span>Version Control, Debugging & Optimization</span>
+            </div>
+          </div>
+        </div>
+
+
+
+        <div class="resume-detail about">
+          <h2 class="heading">About<span>Me</span></h2>
+          <p class="desc">Complete Responsive Personal Portfolio Website Using HTML CSS & JavaScript | Codehal
+            Portfolio Website Using HTML CSS & JavaScript | Codehal
+          </p>
+          <div class="resume-list">
+            <div class="resume-item">
+              <p>Name<span>Meet Rakholiya</span></p>
+            </div>
+            <div class="resume-item">
+              <p>Gender<span>Male</span></p>
+            </div>
+            <div class="resume-item">
+              <p>Age<span>23 Years old</span></p>
+            </div>
+            <div class="resume-item">
+              <p>Status<span>Single</span></p>
+            </div>
+            <div class="resume-item">
+              <p>City<span>Surat</span></p>
+            </div>
+            <div class="resume-item">
+              <p>Nationality<span>Indian</span></p>
+            </div>
+            <div class="resume-item">
+              <p>Experience<span>4.5+ years</span></p>
+            </div>
+            <div class="resume-item">
+              <p>Full Time<span>Available</span></p>
+            </div>
+            <div class="resume-item">
+              <p>Freelance<span>Available</span></p>
+            </div>
+            <div class="resume-item">
+              <p>Phone<span>9824731830 / 7984237001</span></p>
+            </div>
+            <div class="resume-item">
+              <p>Email<span>meetrakholiya0510@gmail.com</span></p>
+            </div>
+            <div class="resume-item">
+              <p>Languages<span>English, Hindi, Gujarati</span></p>
+            </div>
+          </div>
+        </div>
+
+
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- portfolio section -->
+  <section class="portfolio" id="portfolio">
+    <h2 class="heading">Latest <span>Projects</span></h2>
+
+    <div class="portfolio-grid">
+      <!-- Project Card 1 -->
+      <div class="portfolio-card">
+        <div class="card-img">
+          <img src="assets/images/cars.png" alt="cars" class="popup-img">
+        </div>
+        <div class="card-content">
+          <h3>Car Factory</h3>
+          <p>Welcome to CarCoversFactory.com, where we deliver durable and reliable vehicle protection built for every
+            make, model, and environment. We focus on quality materials, precise designs, and seamless customer
+            experiences to safeguard your ride from weather, dust, and damage. Let us help you maintain both style and
+            protection with products you can trust.</p>
+        </div>
+      </div>
+
+      <!-- Project Card 2 -->
+      <div class="portfolio-card">
+        <div class="card-img">
+          <img src="assets/images/acca.png" alt="acca" class="popup-img">
+        </div>
+        <div class="card-content">
+          <h3>ACCA Skills</h3>
+          <p>Welcome to ACCA Skills, your gateway to mastering the essential competencies in accounting and finance. Our
+            comprehensive courses are designed to equip you with the practical skills and knowledge required to excel in
+            the ACCA qualification. Whether you're advancing through the Applied Skills level or preparing for the
+            Strategic Professional exams, ACCA Skills provides structured learning pathways to support your career
+            progression.</p>
+        </div>
+      </div>
+
+      <!-- Project Card 3 -->
+      <div class="portfolio-card">
+        <div class="card-img">
+          <img src="assets/images/truewanderer.png" alt="truewanderer" class="popup-img">
+        </div>
+        <div class="card-content">
+          <h3>True Wanderer</h3>
+          <p>Welcome to True Wanderer, your gateway to curated travel experiences that transcend the ordinary.
+            Specializing in bespoke journeys, we craft personalized itineraries that immerse you in the heart of nature,
+            culture, and adventure. Whether you're exploring the serene landscapes of Bhutan, embarking on a wildlife
+            safari in Kenya, or delving into the rich heritage of India, our expert team ensures every detail aligns
+            with your travel aspirations.</p>
+        </div>
+      </div>
+
+      <!-- Project Card 4 -->
+      <div class="portfolio-card">
+        <div class="card-img">
+          <img src="assets/images/matrix.png" alt="matrix" class="popup-img">
+        </div>
+        <div class="card-content">
+          <h3>Matrix Pharma</h3>
+          <p>Welcome to Matrix Pharma Corp, a global leader in providing high-quality Active Pharmaceutical Ingredients
+            (APIs). We specialize in delivering innovative and sustainable solutions across diverse therapeutic areas,
+            including antiretroviral, antiviral, antidiabetic, and cardiovascular treatments. With a commitment to
+            excellence, we partner with pharmaceutical companies worldwide to enhance healthcare access and
+            affordability.</p>
+        </div>
+      </div>
+
+      <!-- Project Card 5 -->
+      <div class="portfolio-card">
+        <div class="card-img">
+          <img src="assets/images/vercel.png" alt="Syscon" class="popup-img">
+        </div>
+        <div class="card-content">
+          <h3>Loose Grown Diamond</h3>
+          <p> Welcome to Loose Grown Diamond, your premier destination for certified lab-grown diamonds and fine
+            jewelry. We offer an extensive collection of over 950,000 IGI, GIA, and GCAL certified diamonds, available
+            in a variety of shapes, sizes, and colors. Our commitment to quality ensures that each diamond is ethically
+            sourced and conflict-free. Explore our customizable engagement rings, wedding bands, and fine jewelry
+            pieces, all crafted to meet your unique preferences.</p>
+        </div>
+      </div>
+
+      <!-- Project Card 6 -->
+      <div class="portfolio-card">
+        <div class="card-img">
+          <img src="assets/images/medivoyage.png" alt="Fullstack Project" class="popup-img">
+        </div>
+        <div class="card-content">
+          <h3>MediVoyage</h3>
+          <p>Welcome to Medivoyage Global, your trusted partner in accessing world-class healthcare services abroad. We
+            specialize in connecting international patients with top-tier hospitals and specialists in India, offering a
+            seamless journey from consultation to recovery. Our comprehensive services include personalized treatment
+            planning, travel coordination, and post-treatment support, ensuring a stress-free experience.</p>
+        </div>
+      </div>
+
+
+    </div>
+  </section>
+
+  <!-- Popup Modal -->
+  <div class="popup" id="imgPopup">
+    <span class="close-btn" id="closePopup">&times;</span>
+    <img src="" alt="popup image" id="popupImage">
+  </div>
+
+  <!-- CSS -->
+  <style>
+    .portfolio .heading {
+
+      margin-bottom: 40px;
+    }
+
+    .portfolio .heading span {
+      color: #ec4899;
+    }
+
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 30px;
+    }
+
+    .portfolio-card {
+      background: #1e293b;
+      border-radius: 15px;
+      overflow: hidden;
+      transition: transform 0.3s ease;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .portfolio-card:hover {
+      transform: translateY(-10px);
+    }
+
+    .card-img img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      cursor: pointer;
+    }
+
+    .card-content {
+      padding: 20px;
+      text-align: left;
+    }
+
+    .card-content h3 {
+      font-size: 1.8rem;
+      margin-bottom: 10px;
+    }
+
+    .card-content p {
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+    }
+
+    .card-content .tech {}
+
+    .links {
+      display: flex;
+      gap: 10px;
+    }
+
+
+    /* Popup Modal */
+    .popup {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.85);
+      justify-content: center;
+      align-items: center;
+      z-index: 1000;
+    }
+
+    .popup img {
+      max-width: 80%;
+      max-height: 80%;
+      border-radius: 10px;
+      box-shadow: 0 5px 25px rgba(0, 0, 0, 0.3);
+    }
+
+    .close-btn {
+      position: absolute;
+      top: 30px;
+      right: 50px;
+      font-size: 6rem;
+      font-weight: bold;
+      color: #fff;
+      cursor: pointer;
+    }
+
+    @media only screen and (min-width:425px) {
+      .close-btn {
+        position: absolute;
+        top: 30px;
+        right: 250px;
+        font-size: 4rem !important;
+        font-weight: bold;
+        color: #fff;
+        cursor: pointer;
+      }
+    }
+
+    .close-btn:hover {
+      color: #ec4899;
+    }
+  </style>
+
+  <!-- JS -->
+  <script>
+    const popup = document.getElementById("imgPopup");
+    const popupImg = document.getElementById("popupImage");
+    const closeBtn = document.getElementById("closePopup");
+    const images = document.querySelectorAll(".popup-img");
+
+    images.forEach(img => {
+      img.addEventListener("click", () => {
+        popup.style.display = "flex";
+        popupImg.src = img.src;
+      });
+    });
+
+    closeBtn.addEventListener("click", () => {
+      popup.style.display = "none";
+    });
+
+    // Close popup when clicking outside image
+    popup.addEventListener("click", (e) => {
+      if (e.target === popup) {
+        popup.style.display = "none";
+      }
+    });
+  </script>
+
+
+  <!-- contact section -->
+  <section class="contact">
+    <div class="contact-container">
+      <div class="contact-box">
+        <h2>Let's Work Together</h2>
+        <p>We’d love to hear from you! Whether you have a project idea, a question, or just want to say hello,
+          feel free to reach out. Your thoughts and feedback mean a lot to us, and we’ll get back to you as
+          soon as possible. Let’s connect and create something amazing together!</p>
+
+        <div class="contact-detail">
+          <i class='bx bxs-phone'></i>
+          <div class="detail">
+            <p>Phone</p>
+            <p>9824731830 / 7984237001</p>
+          </div>
+        </div>
+
+
+        <div class="contact-detail">
+          <i class='bx bxs-envelope'></i>
+          <div class="detail">
+            <p>Email</p>
+            <p>meetrakholiya0510@gmail.com</p>
+          </div>
+        </div>
+
+
+      </div>
+
+      <div class="contact-box">
+        <form action="send_email.php" method="post">
+          <h2 class="heading">Contact<span>Me!</span></h2>
+          <div class="field-box">
+            <input type="text" placeholder="Full Name" name="name" required>
+            <input type="email" placeholder="Email Address" name="email" required>
+            <input type="text" placeholder="Phone NUmber" name="phone" required>
+            <input type="text" placeholder="Email Subject" name="subject" required>
+            <textarea name="" id="" placeholder="Your Message" name="message" required></textarea>
+          </div>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+
+
+    </div>
+  </section>
+
+
+  <!-- custom js -->
+  <script src="js/script.js"></script>
+</body>
+
+</html>
